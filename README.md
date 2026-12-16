@@ -2,15 +2,11 @@
 
 ### Computer Science Engineer | Software Developer | AI/ML Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&width=700&lines=Building+Real-World+Software+Solutions;Exploring+AI+and+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%7C+Building+%7C+Growing)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Software%20Development-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Development-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Interest-AI%2FML-purple?style=for-the-badge](https://img.shields.io/badge/Interest-AI%2FML-purple?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)" />
-\</p>
+![Software Development](https://img.shields.io/badge/Focus-Software%20Development-blue?style=for-the-badge)
+![AI/ML](https://img.shields.io/badge/Interest-AI%2FML-purple?style=for-the-badge)
+![Java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 
 ---
 
@@ -35,33 +31,39 @@ I enjoy transforming ideas into practical technology solutions, exploring machin
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,cpp,c,js](https://skillicons.dev/icons?i=java,python,cpp,c,js)" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Web Development & Backend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,flask,spring](https://skillicons.dev/icons?i=html,css,js,react,flask,spring)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 ### AI, Machine Learning & Data Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,sklearn,tensorflow,numpy,pandas](https://skillicons.dev/icons?i=python,sklearn,tensorflow,numpy,pandas)" />
-\</p>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-### Database & Tools
+### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,git,github,androidstudio,vscode](https://skillicons.dev/icons?i=mysql,sqlite,git,github,androidstudio,vscode)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Core Computer Science
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
-- DBMS and SQL
+- Database Management Systems
 - Operating Systems
 - Computer Networks
 - System Design Fundamentals
@@ -72,20 +74,17 @@ I enjoy transforming ideas into practical technology solutions, exploring machin
 
 ## 🚀 Featured Projects
 
-I enjoy building projects that solve practical problems using software engineering, AI, and machine learning.
-
 ### 01. Maskters
 
 A project focused on identifying potentially fraudulent or suspicious online platforms and helping users make safer decisions online.
 
-**Focus Areas:** Web Security, Detection, Software Development.
+**Focus Areas:** Web Security, Fraud Detection, Software Development.
 
 ### 02. SYNCNET – Universal Offline Sync System
 
 An offline communication and synchronization solution designed for environments with limited or unavailable internet connectivity.
 
-**Key Focus Areas:**
-
+**Key Features:**
 - Offline peer-to-peer communication.
 - Local network synchronization.
 - Multi-hop message forwarding.
@@ -107,14 +106,13 @@ An intelligent solution focused on identifying potential burnout risks through d
 
 ### 05. SkyGuard – Intelligent Sensor Fault Detection
 
-A machine learning-based sensor monitoring solution designed to identify functional faults and abnormal sensor behavior.
+A machine learning-based sensor monitoring solution designed to identify sensor functional faults and abnormal sensor behavior.
 
-**Key Focus Areas:**
-
-- Sensor fault and functionality detection.
+**Key Features:**
+- Sensor functionality and fault detection.
 - Anomaly detection.
-- Monitoring abnormal sensor behavior.
-- Data-driven identification of sensor issues.
+- Identification of abnormal sensor behavior.
+- Data-driven sensor monitoring.
 
 **Focus Areas:** Machine Learning, Sensor Monitoring, Anomaly Detection.
 
@@ -122,8 +120,7 @@ A machine learning-based sensor monitoring solution designed to identify functio
 
 A machine learning-based water analytics solution focused on calculating Non-Revenue Water (NRW) and presenting analytical insights through a dashboard powered by a Random Forest model.
 
-**Key Focus Areas:**
-
+**Key Features:**
 - Non-Revenue Water (NRW) calculation.
 - Machine learning-based analysis.
 - Random Forest model.
@@ -191,14 +188,11 @@ A machine learning-based water analytics solution focused on calculating Non-Rev
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akshara2006-psit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akshara2006-psit\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akshara2006-psit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=akshara2006-psit&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshara2006-psit\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=akshara2006-psit&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -206,14 +200,14 @@ A machine learning-based water analytics solution focused on calculating Non-Rev
 
 I'm always excited to connect with developers, collaborate on interesting projects, and explore opportunities in software engineering and AI.
 
-\<p align="center">   \<a href="[https://github.com/akshara2006-psit](https://github.com/akshara2006-psit)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/akshara-gupta-b47231334/](https://www.linkedin.com/in/akshara-gupta-b47231334/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:gakshara21\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akshara2006-psit)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshara-gupta-b47231334/)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gakshara21@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn continuously. Build meaningfully. Grow consistently.\</b>
-\</p>
+### 💡 Learn continuously. Build meaningfully. Grow consistently.
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+⭐ Thanks for visiting my GitHub profile!
