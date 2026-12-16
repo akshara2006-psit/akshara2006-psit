@@ -3,7 +3,7 @@
 ### Computer Science Engineer | Software Developer | AI/ML Enthusiast
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing)" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Building+Real-World+Software+Solutions;Exploring+AI+%26+Machine+Learning;Solving+DSA+Problems+with+Java;Learning+%2C+Building+%2C+Growing)" alt="Typing SVG" />
 \</p>
 
 \<p align="center">
@@ -191,16 +191,13 @@ A machine learning-based water analytics solution focused on calculating Non-Rev
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akshara2006-psit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akshara2006-psit\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=akshara2006-psit&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshara2006-psit\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🐍 Contribution Activity
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akshara2006-psit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akshara2006-psit\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshara2006-psit\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 \<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/akshara2006-psit/akshara2006-psit/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/akshara2006-psit/akshara2006-psit/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation" />
+&#x20; \<img src="[https://streak-stats.demolab.com?user=akshara2006-psit&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshara2006-psit\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 ---
@@ -209,7 +206,7 @@ A machine learning-based water analytics solution focused on calculating Non-Rev
 
 I'm always excited to connect with developers, collaborate on interesting projects, and explore opportunities in software engineering and AI.
 
-\<p align="center">   \<a href="[https://github.com/akshara2006-psit](https://github.com/akshara2006-psit)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="https://www.linkedin.com/in/akshara-gupta-b47231334/">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:gakshara21@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/akshara2006-psit](https://github.com/akshara2006-psit)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/akshara-gupta-b47231334/](https://www.linkedin.com/in/akshara-gupta-b47231334/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:gakshara21\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
 
